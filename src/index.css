@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    @apply antialiased text-slate-900 bg-white;
+  }
+
+  body {
+    @apply text-base leading-relaxed;
+  }
+
+  h1 {
+    @apply text-3xl md:text-4xl font-semibold tracking-tight leading-tight;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl font-semibold tracking-tight leading-snug;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl font-semibold leading-snug;
+  }
+
+  h4 {
+    @apply text-lg font-semibold;
+  }
+
+  h5 {
+    @apply text-base font-semibold uppercase tracking-wide text-slate-600;
+  }
+
+  h6 {
+    @apply text-sm font-semibold uppercase tracking-wide text-slate-500;
+  }
+
+  h1 + p,
+  h2 + p,
+  h3 + p {
+    @apply mt-2;
+  }
+
+  p {
+    @apply text-slate-700;
+  }
+
+  small {
+    @apply text-sm text-slate-500;
+  }
+
+  strong {
+    @apply font-semibold text-slate-900;
+  }
+
+  a {
+    @apply text-zinc-600 underline underline-offset-2 transition-colors;
+  }
+
+  a:hover {
+    @apply text-zinc-700;
+  }
+
+  a:focus-visible {
+    @apply outline-none ring-2 ring-zinc-500 ring-offset-2;
+  }
+
+  input,
+  textarea,
+  select {
+    @apply block w-full rounded-md border border-slate-300
+           bg-white px-3 py-2 text-sm
+           text-slate-900 placeholder:text-slate-400
+           shadow-sm transition;
+
+    @apply focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:border-zinc-500;
+    @apply disabled:bg-slate-100 disabled:text-slate-500 disabled:cursor-not-allowed;
+  }
+
+  input[type="checkbox"] {
+    @apply accent-slate-500;
+  }
+
+  textarea {
+    @apply resize-y;
+  }
+
+  label {
+    @apply mb-1 block text-sm font-medium text-slate-700;
+  }
+
+  button {
+    @apply inline-flex items-center justify-center gap-2
+           rounded-md px-4 py-2 text-sm font-medium
+           transition-colors shadow-sm;
+
+    @apply bg-zinc-600 text-white hover:bg-zinc-700;
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-500 focus-visible:ring-offset-2;
+    @apply disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  button.btn-secondary {
+    @apply bg-slate-100 text-slate-900 hover:bg-slate-200;
+  }
+
+  button.btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700;
+  }
+
+  hr {
+    @apply my-6 border-slate-200;
+  }
+}
